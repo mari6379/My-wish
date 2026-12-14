@@ -57,23 +57,27 @@
     </section>
   </main>
   <script>
-    const form = document.getElementById('answerForm');
-    const answerInput = document.getElementById('answer');
-    const message = document.getElementById('message');
-    const videoSection = document.getElementById('videoSection');
-    form.addEventListener('submit', function (event) {
-      event.preventDefault();
-      const answer = answerInput.value.trim().toLowerCase().replace(/\s+/g, ' ');
-      if (answer === 'egg puff') {
-        message.textContent = 'Correct answer! Your surprise is unlocked ❤️';
-        message.style.color = '#16834a';
-        form.style.display = 'none';
-        videoSection.style.display = 'block';
-      } else {
-        message.textContent = 'Not quite! Try again ❤️';
-        message.style.color = '#c13e5e';
-      }
-    });
+const form = document.getElementById('answerForm');
+const answerInput = document.getElementById('answer');
+const message = document.getElementById('message');
+const videoSection = document.getElementById('videoSection');
+
+form.addEventListener('submit', function (event) {
+  event.preventDefault();
+
+  const answer = answerInput.value.trim().toLowerCase().replace(/\s+/g, '');
+
+  if (answer === 'eggpuff') {
+    message.textContent = 'Correct answer! Your surprise is unlocked ❤️';
+    message.style.color = '#16834a';
+    form.style.display = 'none';
+    videoSection.style.display = 'block';
+  } else {
+    message.textContent = 'Not quite! Try again ❤️';
+    message.style.color = '#c13e5e';
+  }
+});
+
   </script>
 </body>
 </html>
